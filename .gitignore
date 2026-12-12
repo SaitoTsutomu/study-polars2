@@ -7,11 +7,11 @@ work/
 .envrc
 .python-version
 Untitled*.ipynb
-nbs/Polars100Knock.ipynb
-nbs/study_polars.ipynb
-nbs/titanic.parquet
-nbs/study_polars2.md
-nbs/review.md
+notebooks/Polars100Knock.ipynb
+notebooks/study_polars.ipynb
+notebooks/titanic.parquet
+notebooks/study_polars2.md
+notebooks/review.md
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

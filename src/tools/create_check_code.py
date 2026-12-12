@@ -166,7 +166,7 @@ def create_check_code(  # ruff:ignore[complex-structure, too-many-branches, too-
 
 
 if __name__ == "__main__":
-    in_nb = Path("nbs/study_polars2.ipynb")
+    in_nb = Path("notebooks/study_polars2.ipynb")
     out_ok = Path("tmp/code_ok.py")
     out_ng = Path("tmp/code_ng.py")
     func2prob: dict[str, list[str]] = defaultdict(list)
@@ -175,7 +175,7 @@ if __name__ == "__main__":
         out_ng.open("w", encoding="utf-8") as fp_ng,
     ):
         create_check_code(in_nb, fp_ok, fp_ng, func2prob)
-    with Path("nbs/index.md").open("w", encoding="utf-8") as fp:
+    with Path("notebooks/index.md").open("w", encoding="utf-8") as fp:
         fp.write("# Index\n\n")
         for key in sorted(func2prob, key=str.lower):
             fp.write(f"* `{key}`:\n")

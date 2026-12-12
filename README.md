@@ -8,7 +8,7 @@ https://docs.pola.rs/
 
 次の関数を扱っています。
 
-https://github.com/SaitoTsutomu/study-polars2/blob/master/nbs/index.md
+https://github.com/SaitoTsutomu/study-polars2/blob/master/notebooks/index.md
 
 ## 準備
 
@@ -26,7 +26,7 @@ cd study-polars2-master
 
 ## 演習開始
 
-演習用のオリジナルファイルは、`nbs/study_polars2.ipynb`です。
+演習用のオリジナルファイルは、`notebooks/study_polars2.ipynb`です。
 次のコマンドを実行すると、このファイルを`work/study_polars2.ipynb`にコピーし、`work`ディレクトリでJupyterが起動します。
 
 ```
@@ -50,7 +50,7 @@ uv run study-polars2
 下記のコマンドで、進捗を確認できます。
 
 ```sh
-uv run nbs/status.py
+uv run notebooks/status.py
 ```
 
 ## 復習
@@ -61,7 +61,7 @@ uv run nbs/status.py
 下記のコマンドで、復習したい問題を抜き出すことができます。
 
 ```sh
-uv run nbs/make_review.py
+uv run notebooks/make_review.py
 ```
 
 抜き出した問題が依存しているオブジェクトがあれば、そのオブジェクトの生成を問題に含めてください。
